@@ -68,7 +68,7 @@ If you are interested in my work, please feel free to drop me an email: <a href=
 
 <li style="margin-bottom: 8px;">
   <span style="background: #fee2e2; color: #991b1b; font-size: 0.78em; font-weight: 700; padding: 2px 9px; border-radius: 5px; margin-right: 8px;">2026.04</span>
-  New Conference Paper <strong>Entity-Preserving Biomedical Abstract Augmentation via Constraint-Driven Distillation</strong><a href="https://embc.embs.org/2026/" target="_blank" rel="noopener noreferrer" aria-label="Open paper on arXiv" style="display: inline; margin-left: 2px; color: #991b1b; text-decoration: none; font-size: 0.98em; font-weight: 700; vertical-align: 0.06em;">↗</a> Accepted by <strong>EMBC 2026</strong>.
+  New Conference Paper <strong>Entity-Preserving Biomedical Abstract Augmentation via Constraint-Driven Distillation</strong><a href="https://doi.org/10.1109/EMBC60369.2026.11837168" target="_blank" rel="noopener noreferrer" aria-label="Open paper on arXiv" style="display: inline; margin-left: 2px; color: #991b1b; text-decoration: none; font-size: 0.98em; font-weight: 700; vertical-align: 0.06em;">↗</a> Accepted by <strong>EMBC 2026</strong>.
 </li>
 
 
@@ -122,7 +122,45 @@ If you are interested in my work, please feel free to drop me an email: <a href=
   </div>
 </div>
 
+<div class='publication-item' style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #eaeaea;">
+  <div style="font-size: 1.15em; font-weight: 600; color: #2c3e50; line-height: 1.4; margin-bottom: 4px;">
+    Entity-Preserving Biomedical Abstract Augmentation via Constraint-Driven Distillation
+  </div>
+  <div style="color: #4b5563; font-size: 0.95em; margin-bottom: 4px;">
+    <b>Jyun-Ping Kao</b>, Rishi Ananth, Wooyong Choi, Sanggoo Kang, Jonghye Woo
+  </div>
+  <div style="color: #166534; font-style: normal; font-weight: 500; font-size: 0.95em; margin-bottom: 12px;">
+    2026 48th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)
+  </div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+    <span style="background-color: #ffedd5; color: #9a3412; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; font-weight: 500;">
+      Conference Paper
+    </span>
+    <a href="https://doi.org/10.1109/EMBC60369.2026.11837168" target="_blank" style="text-decoration: none; border: 1px solid #d1d5db; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; color: #374151; transition: background-color 0.2s;">
+      Link 🔗
+    </a>
+  </div>
+</div>
 
+<div class='publication-item' style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #eaeaea;">
+  <div style="font-size: 1.15em; font-weight: 600; color: #2c3e50; line-height: 1.4; margin-bottom: 4px;">
+    Improving Rare Disease Diagnosis via Contrastive Metric Learning for HPO Phenotype Extraction
+  </div>
+  <div style="color: #4b5563; font-size: 0.95em; margin-bottom: 4px;">
+    Rishi Ananth, <b>Jyun-Ping Kao</b>, Wooyong Choi, Sanggoo Kang, Jonghye Woo
+  </div>
+  <div style="color: #166534; font-style: normal; font-weight: 500; font-size: 0.95em; margin-bottom: 12px;">
+    2026 48th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)
+  </div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+    <span style="background-color: #ffedd5; color: #9a3412; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; font-weight: 500;">
+      Conference Paper
+    </span>
+    <a href="https://doi.org/10.1109/EMBC60369.2026.11836710" target="_blank" style="text-decoration: none; border: 1px solid #d1d5db; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; color: #374151; transition: background-color 0.2s;">
+      Link 🔗
+    </a>
+  </div>
+</div>
 
 <div class='publication-item' style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #eaeaea;">
   <div style="font-size: 1.15em; font-weight: 600; color: #2c3e50; line-height: 1.4; margin-bottom: 4px;">
@@ -458,7 +496,7 @@ If you are interested in my work, please feel free to drop me an email: <a href=
       </div>
 
       <div style="display: flex; flex-wrap: wrap; gap: 8px; line-height: 1.5;">
-      <a href="https://ai.jmir.org/" target="_blank" style="text-decoration: none; background: #f7fee7; color: #3f6212; border: 1px solid #d9f99d; padding: 4px 9px; border-radius: 999px; font-size: 0.84em; font-weight: 500;">IEEE ICASSP 2026</a>
+      <a href="https://2026.ieeeicassp.org/" target="_blank" style="text-decoration: none; background: #f7fee7; color: #3f6212; border: 1px solid #d9f99d; padding: 4px 9px; border-radius: 999px; font-size: 0.84em; font-weight: 500;">IEEE ICASSP 2026</a>
         <a href="https://2026.ieeeicip.org/" target="_blank" style="text-decoration: none; background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; padding: 4px 9px; border-radius: 999px; font-size: 0.84em; font-weight: 500;">IEEE ICIP 2026</a>
         <a href="https://embc.embs.org/2026/" target="_blank" style="text-decoration: none; background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; padding: 4px 9px; border-radius: 999px; font-size: 0.84em; font-weight: 500;">IEEE EMBC 2026</a>
         <a href="https://2026.midl.io/" target="_blank" style="text-decoration: none; background: #f0f9ff; color: #075985; border: 1px solid #bae6fd; padding: 4px 9px; border-radius: 999px; font-size: 0.84em; font-weight: 500;">MIDL 2026</a>
