@@ -1,0 +1,23 @@
+---
+permalink: /publications/
+title: "Publications"
+excerpt: "Full list of publications by Jyun-Ping Kao"
+author_profile: true
+---
+
+<h1 id="all-publications">All Publications</h1>
+
+<p>
+  <a href="/#publications">← Back to homepage</a>
+  &nbsp;·&nbsp;
+  <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+</p>
+
+{% assign current_year = "" %}
+{% for pub in site.data.publications %}
+{% if pub.year != current_year %}
+<h2 id="y{{ pub.year }}">{{ pub.year }}</h2>
+{% assign current_year = pub.year %}
+{% endif %}
+{% include publication-item.html pub=pub %}
+{% endfor %}

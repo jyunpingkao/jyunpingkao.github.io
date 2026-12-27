@@ -1,0 +1,73 @@
+# 論文清單：首頁的 Selected Publications 和 /publications/ 分頁都讀這個檔。
+# 新增論文：複製一段貼到最上面，改內容即可（新的在上面，同一年的要放在一起）。
+#   type     : Journal 或 Conference
+#   selected : true = 也顯示在首頁；不想放首頁就刪掉這一行
+# 你的名字 "Jyun-Ping Kao" 會自動變粗體，不用加 <b>。
+
+- title: "Interpretable and backpropagation-free Green Learning for efficient multi-task echocardiographic segmentation and classification"
+  authors: "Jyun-Ping Kao, Jiaxin Yang, C.-C. Jay Kuo, Jonghye Woo"
+  venue: "APSIPA Transactions on Signal and Information Processing, 2026"
+  year: 2026
+  type: Journal
+  link: "https://doi.org/10.1108/ATSIP-02-2026-0008"
+  selected: true
+
+- title: "Entity-Preserving Biomedical Abstract Augmentation via Constraint-Driven Distillation"
+  authors: "Jyun-Ping Kao, Rishi Ananth, Wooyong Choi, Sanggoo Kang, Jonghye Woo"
+  venue: "2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)"
+  year: 2026
+  type: Conference
+  link: "https://doi.org/10.1109/EMBC60369.2026.11837168"
+  selected: true
+
+- title: "Improving Rare Disease Diagnosis via Contrastive Metric Learning for HPO Phenotype Extraction"
+  authors: "Rishi Ananth, Jyun-Ping Kao, Wooyong Choi, Sanggoo Kang, Jonghye Woo"
+  venue: "2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)"
+  year: 2026
+  type: Conference
+  link: "https://doi.org/10.1109/EMBC60369.2026.11836710"
+
+- title: "Cross-Modal Fine-Tuning of 3D Convolutional Foundation Models for ADHD Classification with Low-Rank Adaptation"
+  authors: "Jyun-Ping Kao, Shinyeong Rho, Shahar Lazarev, Hyun-Hae Cho, Fangxu Xing, Taehoon Shin, C.-C. Jay Kuo, Jonghye Woo"
+  venue: "2026 IEEE International Symposium on Biomedical Imaging (ISBI)"
+  year: 2026
+  type: Conference
+  link: "https://doi.org/10.1109/ISBI61048.2026.11515951"
+  selected: true
+
+- title: "A novel deep learning based automatic ultrasonic posterior cruciate ligament clinical assessment tool"
+  authors: "Jyun-Ping Kao, Jiajing Zhang, Wei-Ning Lee, Chung-Ping Chen, Lawrence Chun-Man Lau"
+  venue: "npj Artificial Intelligence, 2026"
+  year: 2026
+  type: Journal
+  link: "https://doi.org/10.1038/s44387-025-00058-y"
+  selected: true
+
+- title: "LoRA-Enhanced RT-DETR: First Low-Rank Adaptation based DETR for real-time full body anatomical structures identification in musculoskeletal ultrasound"
+  authors: "Jyun-Ping Kao, Yu-Ching Chung, Hao-Yu Hung, Chung-Ping Chen, Wen-Shiang Chen"
+  venue: "Computerized Medical Imaging and Graphics, 2025"
+  year: 2025
+  type: Journal
+  link: "https://doi.org/10.1016/j.compmedimag.2025.102583"
+  selected: true
+
+- title: "Transformer Based Real Time Musculoskeletal Anatomical Structure Detection in Clinical Use"
+  authors: "Jyun-Ping Kao, Hao-Yu Hung, Ping-Xuan Chen, Chung-Ping Chen, Wen-Shiang Chen"
+  venue: "2024 IEEE 24th International Conference on Bioinformatics and Bioengineering (BIBE)"
+  year: 2024
+  type: Conference
+  link: "https://doi.org/10.1109/BIBE63649.2024.10820491"
+
+- title: "Real time musculoskeletal ultrasound image annotations"
+  authors: "Hao-Yu Hung, Jyun-Ping Kao, Hsin-Yuan Chu, Chung-Ping Chen, Wen-Shiang Chen"
+  venue: "Proc. SPIE 13487, Optics and Photonics International Congress 2024"
+  year: 2024
+  type: Conference
+  link: "https://doi.org/10.1117/12.3052319"
+
+- title: "Enhancing Multi-Object Detection in Ultrasound Images Through Semi-Supervised Learning, Focal Loss and Relation of Frame"
+  authors: "Hsin-Yuan Chu, Chueh-Hung Wu, Ping-Xuan Chen, Hao-Yu Hung, Jyun-Ping Kao, Chung-Ping Chen, Wen-Shiang Chen"
+  venue: "Ultrasound in Medicine & Biology, 2024"
+  year: 2024
+  type: Journal
+  link: "https://doi.org/10.1016/j.ultrasmedbio.2024.08.012"
