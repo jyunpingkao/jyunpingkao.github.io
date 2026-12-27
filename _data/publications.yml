@@ -43,6 +43,14 @@
   link: "https://doi.org/10.1038/s44387-025-00058-y"
   selected: true
 
+- title: "Large language models in radiology: A technical and clinical perspective"
+  authors: "Jyun-Ping Kao, Huan-Tang Kao"
+  venue: "European Journal of Radiology Artificial Intelligence, 2025"
+  year: 2025
+  type: Journal
+  link: "https://doi.org/10.1016/j.ejrai.2025.100021"
+  selected: true
+  
 - title: "LoRA-Enhanced RT-DETR: First Low-Rank Adaptation based DETR for real-time full body anatomical structures identification in musculoskeletal ultrasound"
   authors: "Jyun-Ping Kao, Yu-Ching Chung, Hao-Yu Hung, Chung-Ping Chen, Wen-Shiang Chen"
   venue: "Computerized Medical Imaging and Graphics, 2025"
