@@ -1,9 +1,8 @@
-<div class="publication-item" style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #eaeaea;">
-  <div style="font-size: 1.15em; font-weight: 600; color: #2c3e50; line-height: 1.4; margin-bottom: 4px;">{{ include.pub.title | escape }}</div>
-  <div style="color: #4b5563; font-size: 0.95em; margin-bottom: 4px;">{{ include.pub.authors | replace: "Jyun-Ping Kao", "<b>Jyun-Ping Kao</b>" }}</div>
-  <div style="color: #166534; font-style: normal; font-weight: 500; font-size: 0.95em; margin-bottom: 12px;">{{ include.pub.venue | escape }}</div>
-  <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-    <span style="{% if include.pub.type == 'Journal' %}background-color: #e0e7ff; color: #3730a3;{% else %}background-color: #ffedd5; color: #9a3412;{% endif %} padding: 2px 8px; border-radius: 4px; font-size: 0.85em; font-weight: 500;">{{ include.pub.type }} Paper</span>
-    <a href="{{ include.pub.link }}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; border: 1px solid #d1d5db; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; color: #374151; transition: background-color 0.2s;">Link 🔗</a>
+<div class="b-pub y{{ include.pub.year }}">
+  <div class="b-when">{{ include.pub.year }}<br>{{ include.pub.type }}</div>
+  <div class="b-what">
+    <div class="b-title">{{ include.pub.title | escape }}</div>
+    <div class="b-auth">{{ include.pub.authors | replace: "Jyun-Ping Kao", "<b>Jyun-Ping Kao</b>" }}</div>
+    <div class="b-venue"><a href="{{ include.pub.link }}" target="_blank" rel="noopener noreferrer">{{ include.pub.venue | escape }}</a></div>
   </div>
 </div>

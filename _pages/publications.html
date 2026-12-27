@@ -1,23 +1,16 @@
 ---
 permalink: /publications/
 title: "Publications"
-excerpt: "Full list of publications by Jyun-Ping Kao"
-author_profile: true
+description: "Full list of publications by Jyun-Ping Kao"
 ---
 
 <h1 id="all-publications">All Publications</h1>
 
-<p>
-  <a href="/#publications">← Back to homepage</a>
-  &nbsp;·&nbsp;
-  <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-</p>
+<div class="b-actions b-top">
+  <a class="b-btn" href="/#publications">Back to homepage</a>
+  <a class="b-btn" href="{{ site.author.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+</div>
 
-{% assign current_year = "" %}
 {% for pub in site.data.publications %}
-{% if pub.year != current_year %}
-<h2 id="y{{ pub.year }}">{{ pub.year }}</h2>
-{% assign current_year = pub.year %}
-{% endif %}
 {% include publication-item.html pub=pub %}
 {% endfor %}

@@ -1,49 +1,75 @@
----
-layout: compress
----
-
 <!doctype html>
-<html lang="en" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign title = site.title %}{% if page.title %}{% assign title = page.title | append: " - " | append: site.title %}{% endif %}
+  {% assign description = page.description | default: site.description %}
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#15244b">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@500&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body id="top">
+  <header class="menu">
+    <nav aria-label="Main">
+      <a class="menu-name" href="/#top">{{ site.author.name }}</a>
+      <ul class="menu-list">
+        {% for item in site.data.navigation %}<li><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <button class="menu-more" type="button" aria-label="More sections" aria-expanded="false" hidden><i></i><i></i><i></i></button>
+      <ul class="menu-rest" hidden></ul>
+    </nav>
+  </header>
 
-  <body>
+  {% if page.scene %}
+  <div class="b-scene">
+    <picture>
+      <source media="(max-width: 640px)" srcset="/assets/img/snowfield-phone.webp" width="1170" height="594">
+      <img src="/assets/img/snowfield.webp" width="2600" height="734" fetchpriority="high" alt="Two snowmen on a frozen lake below snow-covered hills">
+    </picture>
+  </div>
+  {% endif %}
 
-  
-      <!-- Default Statcounter code for Personal Website
-  https://jyunpingkao.github.io/ -->
-  <script type="text/javascript">
-  var sc_project=13334154; 
-  var sc_invisible=1; 
-  var sc_security="6702f234"; 
-  </script>
-  <script type="text/javascript"
-  src="https://www.statcounter.com/counter/counter.js" async></script>
-  <noscript><div class="statcounter"><a title="Web Analytics Made Easy -
-  Statcounter" href="https://statcounter.com/" target="_blank"><img
-  class="statcounter" src="https://c.statcounter.com/13334154/0/6702f234/1/"
-  alt="Web Analytics Made Easy - Statcounter"
-  referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-  <!-- End of Statcounter Code -->
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
+  <div class="wrap">
+    {% assign me = site.author %}
+    <aside class="profile">
+      <div class="profile-photo"><img src="/assets/img/profile.jpg" width="600" height="600" alt="{{ me.name }}"></div>
+      <div class="profile-name">{{ me.name }}<span lang="zh-Hant">{{ me.name_zh }}</span><p>{{ site.description }}</p></div>
+      <ul>
+        <li>{% include icon.html name="pin" %}<span>{{ me.location }}</span></li>
+        <li><a href="mailto:{{ me.email }}" title="Email" aria-label="Email">{% include icon.html name="email" %}<span>Email</span></a></li>
+        <li><a href="{{ me.linkedin }}" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>
+        <li><a href="{{ me.scholar | escape }}" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="scholar" %}<span>Google Scholar</span></a></li>
+        <li><a href="{{ me.orcid }}" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}<span>ORCID</span></a></li>
+      </ul>
+    </aside>
 
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
-      </article>
-    </div>
+    <main>
+{{ content }}
+    </main>
+  </div>
 
-    {% include scripts.html %}
-
-  </body>
+  <script src="/assets/site.js"></script>
+  {% if jekyll.environment == "production" %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVNN0XMP54"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-KVNN0XMP54');</script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="3426b91d-a72f-4313-a1c9-ebc0a8fb4dc5"></script>
+  <script>var sc_project = 13334154, sc_invisible = 1, sc_security = "6702f234";</script>
+  <script async src="https://www.statcounter.com/counter/counter.js"></script>
+  {% endif %}
+</body>
 </html>
