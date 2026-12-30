@@ -82,10 +82,6 @@ main > h1:first-child { margin-top:1.75rem; }
 .b-btn:hover { opacity:.82; }
 .b-btn:focus-visible { outline:3px solid var(--y2022); outline-offset:2px; }
 
-/* year key */
-.b-key { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:var(--gap); margin:2.4rem 0 0; font-variant-numeric:tabular-nums; }
-.b-key span { background:var(--t); color:var(--i); padding:1.5rem .6rem .45rem; font-size:.88rem; line-height:1.2; }
-.b-cap { font-size:.88rem; color:var(--soft); margin:.5rem 0 0; }
 
 /* rows: news and publications */
 ul.b-rows { list-style:none; margin:0; padding:0; }
@@ -129,7 +125,6 @@ ul.b-rows li, .b-pub { display:grid; grid-template-columns:104px minmax(0,1fr); 
 
 @media (max-width:640px) {
   .b-intro p:first-child { font-size:1.2rem; }
-  .b-key span { padding:1.1rem .25rem .35rem; font-size:clamp(.62rem,3vw,.75rem); }
   .b-chips a { padding:.5rem .7rem; }
   ul.b-rows li, .b-pub { grid-template-columns:84px minmax(0,1fr); column-gap:.85rem; }
   .b-when { padding:.55rem .45rem; font-size:.78rem; }
